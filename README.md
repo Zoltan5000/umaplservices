@@ -1,4 +1,6 @@
-# African Produce Logistics and Production Services
+# U.M.A.P.L.
+
+U.M. African Produce Logistics and Production Services.
 
 Website for price estimates, product information and consultation requests for produce from small farms in Ghana, shipped to the U.S. East Coast.
 

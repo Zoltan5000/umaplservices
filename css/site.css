@@ -396,3 +396,6 @@ main li { margin-bottom: .35rem; }
 .legal h2 { font-size: 1.25rem; margin-top: 2rem; }
 .legal h2:first-child { margin-top: 0; }
 .legal p, .legal ul { max-width: var(--measure); }
+
+/* Home page: full business name above the headline */
+.eyebrow { font-size: .85rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--green); margin: 0 0 .75rem; }
